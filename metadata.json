@@ -1,0 +1,6 @@
+{
+  "name": "MediMate",
+  "description": "Smart Family Healthcare & Medication Management Platform — Smarter Medication. Healthier Families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
